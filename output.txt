@@ -1,0 +1,5 @@
+I am writing my own text.
+I created a file called input text.
+I'm going to read through this file ,
+and write it into another file,
+called  output text 
